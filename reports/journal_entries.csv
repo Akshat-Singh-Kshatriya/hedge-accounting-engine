@@ -1,0 +1,133 @@
+je_id,relationship,standard,quarter,description,account,debit,credit
+1,H1 Fair value hedge of fixed-rate debt,Both,2023-12-31,Swap traded: initial recognition at fair value (upfront settlement),Derivative asset / (liability),0.0,15166.20439028844
+1,H1 Fair value hedge of fixed-rate debt,Both,2023-12-31,Swap traded: initial recognition at fair value (upfront settlement),Cash,15166.20439028844,0.0
+2,H1 Fair value hedge of fixed-rate debt,Both,2024-03-31,Swap fair value change before designation (no hedge accounting),Derivative asset / (liability),0.0,794308.9838235759
+2,H1 Fair value hedge of fixed-rate debt,Both,2024-03-31,Swap fair value change before designation (no hedge accounting),P&L: derivative gains (undesignated),794308.9838235759,0.0
+3,H1 Fair value hedge of fixed-rate debt,Both,2024-06-30,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),0.0,330402.3657091034
+3,H1 Fair value hedge of fixed-rate debt,Both,2024-06-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,330402.3657091034,0.0
+3,H1 Fair value hedge of fixed-rate debt,Both,2024-06-30,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,339456.979707852,0.0
+3,H1 Fair value hedge of fixed-rate debt,Both,2024-06-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,339456.979707852
+4,H1 Fair value hedge of fixed-rate debt,Both,2024-09-30,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),2105309.8167814687,0.0
+4,H1 Fair value hedge of fixed-rate debt,Both,2024-09-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,2105309.8167814687
+4,H1 Fair value hedge of fixed-rate debt,Both,2024-09-30,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,0.0,2166174.0209655166
+4,H1 Fair value hedge of fixed-rate debt,Both,2024-09-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,2166174.0209655166,0.0
+5,H1 Fair value hedge of fixed-rate debt,Both,2024-12-31,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),0.0,547658.9078789423
+5,H1 Fair value hedge of fixed-rate debt,Both,2024-12-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,547658.9078789423,0.0
+5,H1 Fair value hedge of fixed-rate debt,Both,2024-12-31,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,560076.6697196066,0.0
+5,H1 Fair value hedge of fixed-rate debt,Both,2024-12-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,560076.6697196066
+6,H1 Fair value hedge of fixed-rate debt,Both,2025-03-31,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),286963.5277079642,0.0
+6,H1 Fair value hedge of fixed-rate debt,Both,2025-03-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,286963.5277079642
+6,H1 Fair value hedge of fixed-rate debt,Both,2025-03-31,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,0.0,305034.2161858827
+6,H1 Fair value hedge of fixed-rate debt,Both,2025-03-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,305034.2161858827,0.0
+7,H1 Fair value hedge of fixed-rate debt,Both,2025-06-30,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),209885.04371757188,0.0
+7,H1 Fair value hedge of fixed-rate debt,Both,2025-06-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,209885.04371757188
+7,H1 Fair value hedge of fixed-rate debt,Both,2025-06-30,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,0.0,220764.67036610842
+7,H1 Fair value hedge of fixed-rate debt,Both,2025-06-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,220764.67036610842,0.0
+8,H1 Fair value hedge of fixed-rate debt,Both,2025-09-30,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),280456.09816142416,0.0
+8,H1 Fair value hedge of fixed-rate debt,Both,2025-09-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,280456.09816142416
+8,H1 Fair value hedge of fixed-rate debt,Both,2025-09-30,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,0.0,295929.0216856152
+8,H1 Fair value hedge of fixed-rate debt,Both,2025-09-30,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,295929.0216856152,0.0
+9,H1 Fair value hedge of fixed-rate debt,Both,2025-12-31,Swap FV change and hedged-risk basis adjustment on the debt,Derivative asset / (liability),324129.7177397208,0.0
+9,H1 Fair value hedge of fixed-rate debt,Both,2025-12-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,0.0,324129.7177397208
+9,H1 Fair value hedge of fixed-rate debt,Both,2025-12-31,Swap FV change and hedged-risk basis adjustment on the debt,Debt: fair value hedge basis adjustment,0.0,333425.77637700737
+9,H1 Fair value hedge of fixed-rate debt,Both,2025-12-31,Swap FV change and hedged-risk basis adjustment on the debt,P&L: interest expense - fair value hedge adjustments,333425.77637700737,0.0
+10,H2 Cash flow hedge of Term SOFR loan,Both,2023-12-31,Swap traded: initial recognition at fair value (upfront settlement),Derivative asset / (liability),6702.656783080663,0.0
+10,H2 Cash flow hedge of Term SOFR loan,Both,2023-12-31,Swap traded: initial recognition at fair value (upfront settlement),Cash,0.0,6702.656783080663
+11,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-03-31,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),297761.14453495276,0.0
+11,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-03-31,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,0.0,297761.14453495276
+12,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-03-31,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),297761.14453495276,0.0
+12,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-03-31,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,0.0,297761.14453495276
+13,H2 Cash flow hedge of Term SOFR loan,Both,2024-03-31,Quarterly swap net settlement (hedged interest hits P&L),Cash,118001.1765836598,0.0
+13,H2 Cash flow hedge of Term SOFR loan,Both,2024-03-31,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,118001.1765836598
+14,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-06-30,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),141555.1532799289,0.0
+14,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-06-30,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,0.0,141555.1532799289
+15,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-06-30,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),141555.1532799289,0.0
+15,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-06-30,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,0.0,141555.1532799289
+16,H2 Cash flow hedge of Term SOFR loan,Both,2024-06-30,Quarterly swap net settlement (hedged interest hits P&L),Cash,120498.45058244033,0.0
+16,H2 Cash flow hedge of Term SOFR loan,Both,2024-06-30,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,120498.45058244033
+17,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),0.0,797683.6766269195
+17,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,727901.7171779278,0.0
+17,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,69781.95944899169,0.0
+18,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-09-30,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),0.0,797683.6766269195
+18,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-09-30,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,797683.6766269195,0.0
+19,H2 Cash flow hedge of Term SOFR loan,Both,2024-09-30,Quarterly swap net settlement (hedged interest hits P&L),Cash,127329.5343658499,0.0
+19,H2 Cash flow hedge of Term SOFR loan,Both,2024-09-30,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,127329.5343658499
+20,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),110848.76313052233,0.0
+20,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,0.0,41066.8036815307
+20,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2024-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,0.0,69781.95944899163
+21,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-12-31,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),110848.76313052233,0.0
+21,H2 Cash flow hedge of Term SOFR loan,ASC 815,2024-12-31,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,0.0,110848.76313052233
+22,H2 Cash flow hedge of Term SOFR loan,Both,2024-12-31,Quarterly swap net settlement (hedged interest hits P&L),Cash,68876.59236638485,0.0
+22,H2 Cash flow hedge of Term SOFR loan,Both,2024-12-31,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,68876.59236638485
+23,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-03-31,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),0.0,76667.54847784655
+23,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-03-31,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,49934.76289160596,0.0
+23,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-03-31,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,26732.785586240585,0.0
+24,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-03-31,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),0.0,76667.54847784655
+24,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-03-31,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,76667.54847784655,0.0
+25,H2 Cash flow hedge of Term SOFR loan,Both,2025-03-31,Quarterly swap net settlement (hedged interest hits P&L),Cash,9817.469618023188,0.0
+25,H2 Cash flow hedge of Term SOFR loan,Both,2025-03-31,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,9817.469618023188
+26,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-06-30,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),0.0,48227.29708787205
+26,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-06-30,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,27300.377412319183,0.0
+26,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-06-30,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,20926.91967555287,0.0
+27,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-06-30,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),0.0,48227.29708787205
+27,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-06-30,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,48227.29708787205,0.0
+28,H2 Cash flow hedge of Term SOFR loan,Both,2025-06-30,Quarterly swap net settlement (hedged interest hits P&L),Cash,8322.364767510224,0.0
+28,H2 Cash flow hedge of Term SOFR loan,Both,2025-06-30,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,8322.364767510224
+29,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),0.0,84071.8457311297
+29,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,121451.86607061687,0.0
+29,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-09-30,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,0.0,37380.02033948718
+30,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-09-30,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),0.0,84071.8457311297
+30,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-09-30,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,84071.8457311297,0.0
+31,H2 Cash flow hedge of Term SOFR loan,Both,2025-09-30,Quarterly swap net settlement (hedged interest hits P&L),Cash,1507.3293627821706,0.0
+31,H2 Cash flow hedge of Term SOFR loan,Both,2025-09-30,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,0.0,1507.3293627821706
+32,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",Derivative asset / (liability),0.0,129496.06011038052
+32,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",OCI: cash flow hedge reserve,111985.7019851128,0.0
+32,H2 Cash flow hedge of Term SOFR loan,IFRS 9,2025-12-31,"Swap FV change: lower-of test to CFHR, excess to P&L",P&L: hedge ineffectiveness,17510.358125267725,0.0
+33,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-12-31,Swap FV change: entire change to AOCI (highly effective),Derivative asset / (liability),0.0,129496.06011038052
+33,H2 Cash flow hedge of Term SOFR loan,ASC 815,2025-12-31,Swap FV change: entire change to AOCI (highly effective),OCI: cash flow hedge reserve,129496.06011038052,0.0
+34,H2 Cash flow hedge of Term SOFR loan,Both,2025-12-31,Quarterly swap net settlement (hedged interest hits P&L),Cash,0.0,16939.855333541946
+34,H2 Cash flow hedge of Term SOFR loan,Both,2025-12-31,Quarterly swap net settlement (hedged interest hits P&L),P&L: interest expense,16939.855333541946,0.0
+35,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-09-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",Derivative asset / (liability),759291.8551636573,0.0
+35,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-09-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: cash flow hedge reserve,0.0,812033.0780084962
+35,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-09-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: forward element reserve,52741.22284483886,0.0
+36,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-09-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,Derivative asset / (liability),759291.8551636573,0.0
+36,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-09-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: cash flow hedge reserve,0.0,812033.0780084962
+36,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-09-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,P&L: cost of sales,81445.87407434512,0.0
+36,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-09-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: forward element reserve,0.0,28704.651229506257
+37,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-12-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",Derivative asset / (liability),0.0,1576191.483324103
+37,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-12-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: cash flow hedge reserve,1509766.7966637462,0.0
+37,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-12-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: forward element reserve,59234.52295681788,0.0
+37,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2024-12-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",P&L: hedge ineffectiveness,7190.163703538943,0.0
+38,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-12-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,Derivative asset / (liability),0.0,1576191.483324103
+38,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-12-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: cash flow hedge reserve,1516956.9603672852,0.0
+38,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-12-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,P&L: cost of sales,81445.87407434512,0.0
+38,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2024-12-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: forward element reserve,0.0,22211.351117527243
+39,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-03-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",Derivative asset / (liability),798256.7046356959,0.0
+39,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-03-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: cash flow hedge reserve,0.0,893567.8786683131
+39,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-03-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: forward element reserve,104541.71876935326,0.0
+39,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-03-31,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",P&L: hedge ineffectiveness,0.0,9230.544736735988
+40,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-03-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,Derivative asset / (liability),798256.7046356959,0.0
+40,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-03-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: cash flow hedge reserve,0.0,902798.4234050491
+40,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-03-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,P&L: cost of sales,81445.87407434512,0.0
+40,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-03-31,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: forward element reserve,23095.84469500814,0.0
+41,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-06-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",Derivative asset / (liability),1712859.427227369,0.0
+41,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-06-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: cash flow hedge reserve,0.0,1802968.2474567597
+41,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-06-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",OCI: forward element reserve,109266.03172637042,0.0
+41,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-06-30,"Forward FV change: spot element (lower-of) to CFHR, forward element to cost-of-hedging reserve",P&L: hedge ineffectiveness,0.0,19157.211496979697
+42,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-06-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,Derivative asset / (liability),1712859.427227369,0.0
+42,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-06-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: cash flow hedge reserve,0.0,1822125.4589537394
+42,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-06-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,P&L: cost of sales,81445.87407434512,0.0
+42,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-06-30,Forward FV change: spot element to AOCI; forward points amortised to cost of sales,OCI: forward element reserve,27820.1576520253,0.0
+43,H3 Cash flow hedge of forecast EUR purchase,Both,2025-06-30,Forward matures: net cash settlement,Cash,1694216.503702619,0.0
+43,H3 Cash flow hedge of forecast EUR purchase,Both,2025-06-30,Forward matures: net cash settlement,Derivative asset / (liability),0.0,1694216.503702619
+44,H3 Cash flow hedge of forecast EUR purchase,Both,2025-09-30,Inventory purchased (EUR 20m at spot),Inventory,23460000.0,0.0
+44,H3 Cash flow hedge of forecast EUR purchase,Both,2025-09-30,Inventory purchased (EUR 20m at spot),Trade payables,0.0,23460000.0
+45,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-09-30,Basis adjustment: CFHR and cost-of-hedging reserve into inventory cost (IFRS 9 6.5.11(d)(i)),OCI: cash flow hedge reserve,1998802.4074698228,0.0
+45,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-09-30,Basis adjustment: CFHR and cost-of-hedging reserve into inventory cost (IFRS 9 6.5.11(d)(i)),OCI: forward element reserve,0.0,325783.4962973804
+45,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-09-30,Basis adjustment: CFHR and cost-of-hedging reserve into inventory cost (IFRS 9 6.5.11(d)(i)),Inventory,0.0,1673018.9111724424
+46,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-12-31,Inventory sold,P&L: cost of sales,21786981.088827558,0.0
+46,H3 Cash flow hedge of forecast EUR purchase,IFRS 9,2025-12-31,Inventory sold,Inventory,0.0,21786981.088827558
+47,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-12-31,Inventory sold,P&L: cost of sales,23460000.0,0.0
+47,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-12-31,Inventory sold,Inventory,0.0,23460000.0
+48,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-12-31,Reclassify AOCI to cost of sales when the hedged item affects earnings (ASC 815-30-35-38),OCI: cash flow hedge reserve,2019999.9999999995,0.0
+48,H3 Cash flow hedge of forecast EUR purchase,ASC 815,2025-12-31,Reclassify AOCI to cost of sales when the hedged item affects earnings (ASC 815-30-35-38),P&L: cost of sales,0.0,2019999.9999999995
